@@ -1,0 +1,20 @@
+Project B: Cryptocurrency Wallet UI Notes
+
+1. Purpose:
+   - Provide a simple interface for sending and receiving cryptocurrency.
+   - Display wallet balance and transaction history.
+
+2. Features:
+   - Balance display updates after each transaction.
+   - Input fields for recipient address and amount.
+   - Transaction history log shown in a text box.
+
+3. Limitations:
+   - No real blockchain integration (mock transactions only).
+   - No persistent storage (history resets when program restarts).
+
+4. Future Improvements:
+   - Connect to a blockchain API for real transactions.
+   - Add user authentication.
+   - Save transaction history to a file or database.
+   - Add "Receive" functionality with QR code generation.

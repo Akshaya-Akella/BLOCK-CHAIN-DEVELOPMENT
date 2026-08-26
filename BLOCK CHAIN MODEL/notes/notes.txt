@@ -1,0 +1,28 @@
+Project A: Simple Blockchain Model Notes
+
+1. Structure:
+   - Each block contains: index, timestamp, data, previous hash, and its own hash.
+   - Genesis block is the first block with no previous hash.
+
+2. Hashing:
+   - SHA-256 is used to generate a unique hash for each block.
+   - Changing any data changes the hash, ensuring immutability.
+
+3. Validation:
+   - The blockchain is valid if:
+     a) Each block’s hash matches its calculated hash.
+     b) Each block’s previous_hash matches the hash of the previous block.
+
+4. Data:
+   - Transactions are stored as JSON objects (sender, receiver, amount).
+   - Example: {"sender": "Alice", "receiver": "Bob", "amount": 5}
+
+5. Demo Run:
+   - Load sample transactions from data/sample_transactions.json.
+   - Add them to the blockchain one by one.
+   - Print the chain to verify hashes and links.
+
+6. Future Improvements:
+   - Add proof-of-work (mining).
+   - Add digital signatures for transactions.
+   - Store chain in a file or database.

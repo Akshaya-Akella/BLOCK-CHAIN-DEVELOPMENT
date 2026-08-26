@@ -1,0 +1,7 @@
+[
+  {"to": "addr123", "amount": 1.5, "status": "sent"},
+  {"to": "addr456", "amount": 0.75, "status": "sent"},
+  {"from": "addr789", "amount": 2.0, "status": "received"},
+  {"to": "addr321", "amount": 0.25, "status": "sent"},
+  {"from": "addr654", "amount": 1.2, "status": "received"}
+]

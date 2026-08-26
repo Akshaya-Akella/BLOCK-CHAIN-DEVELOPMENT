@@ -1,0 +1,26 @@
+Project C: Smart Contract Voting Notes
+
+1. Purpose:
+   - A decentralized voting system where each address can vote once.
+   - Owner controls when voting opens/closes.
+
+2. Features:
+   - Candidate registration at deployment.
+   - Voting restricted to one vote per address.
+   - Events emitted for transparency (Voted, VotingClosed).
+   - Winner calculation with tie detection.
+
+3. Data:
+   - candidates.json: list of candidate names.
+   - sample_votes.json: mock voting data for testing.
+
+4. Testing:
+   - Deploy contract in Remix with candidate names.
+   - Use multiple accounts to cast votes.
+   - Call getWinner() to check results.
+   - Close voting with closeVoting() (owner only).
+
+5. Future Improvements:
+   - Add time-based auto-close.
+   - Store votes on IPFS for audit.
+   - Integrate with a frontend UI.

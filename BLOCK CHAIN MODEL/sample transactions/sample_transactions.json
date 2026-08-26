@@ -1,0 +1,7 @@
+[
+  {"sender": "Alice", "receiver": "Bob", "amount": 5},
+  {"sender": "Charlie", "receiver": "Dave", "amount": 2},
+  {"sender": "Eve", "receiver": "Frank", "amount": 3},
+  {"sender": "Grace", "receiver": "Heidi", "amount": 1},
+  {"sender": "Ivan", "receiver": "Judy", "amount": 4}
+]
